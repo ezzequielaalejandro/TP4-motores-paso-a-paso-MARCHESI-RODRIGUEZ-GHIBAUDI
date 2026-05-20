@@ -24,21 +24,18 @@ switch (tipoPaso){
 
 case 'n':
 
-    pasoNormal_init(int in0, int in1, int in2, int in3);
     pasoNormal(int in0, int in1, int in2, int in3, int pasos);
 
     break;
 
 case 'c':
 
-    pasoCompleto_init(int in0, int in1, int in2, int in3);
     pasoCompleto(int in0, int in1, int in2, int in3, int pasos);
 
     break;
 
 case 'm':
 
-    pasoMedio_init(int in0, int in1, int in2, int in3);
     pasoMedio(int in0, int in1, int in2, int in3, int pasos);
     
     break;
